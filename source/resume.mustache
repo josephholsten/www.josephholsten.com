@@ -25,18 +25,30 @@ self_card:
 
 experience:
 
-- job_title: Fractional Director of Engineering
+- job_title: Principal
   org:
-    name: Zoning Intelligence Platform (Stealth)
+    name: Copper Grove Infrastructure
   location: Remote
-  dt_start:         "2026-01-21"
-  dt_start_display: 2026-01
+  dt_start:         "2026-03-26"
+  dt_start_display: 2026-03
+  dt_ongoing:       true
   content:
-  - Designing and building an end-to-end legal document ingestion pipeline that normalizes municipal and regional ordinances from 22+ jurisdictions into Akoma Ntoso (legal XML), constructs a knowledge graph via NLP, and exposes structured graph context to a fine-tuned SLM at inference time, replacing flat embedding-based retrieval with document-hierarchy-preserving intelligence.
-  - Designed proprietary hierarchical tree indexing for legal code navigation (purpose-built for ordinance structure, analogous to PageIndex), enabling LLM-based tree traversal that preserves title/chapter/section hierarchy rather than collapsing to embedding chunks.
-  - Implementing QLoRA fine-tuning on a self-hosted Qwen 3.5 SLM (OCI, Nvidia GPUs), using distillation as a bridge while land use attorneys and paralegals develop domain training data; collecting user feedback for future RLHF alignment.
-  - Established a deliberate compliance architecture that excludes customer documents from training and inference entirely; this intentional market segment decision eliminates data liability exposure from the ML stack and keeps the platform outside CJIS and PII-heavy use cases.
-  - "Driving benchmark-driven technology selection across the ML stack: evaluating NLP parsers (Stanza, CoreNLP, AllenAI SRL), graph databases (Memgraph, Kuzu, Neo4j, FalkorDB, Apache AGE), and base models (Qwen, OLMo, Phi, Gemma) against the legal domain rather than general leaderboard rankings."
+  - Assess AI platforms as built, by evaluation harness and by code review, and recommend the architecture the evidence supports.
+  - Advise AI platforms on what customer data they may touch and which controls must be in place before real customer data is loaded.
+  - Recommend the path to production (separate environments, repeatable promotion, release gates, a phased go-live), laying out the options and why to pick one.
+
+- job_title: Software Engineering Lead
+  org:
+    name: ZoneLex
+  location: Remote
+  dt_start:         "2026-03-04"
+  dt_start_display: 2026-03
+  dt_end:           "2026-11-13"
+  dt_end_display:   2026-11
+  content:
+  - Simplified the platform's AI architecture by directing an evaluation of fine-tuning against retrieval-augmented generation on an expert-reviewed benchmark, then dropping fine-tuning for the simpler design the results supported.
+  - Replaced each jurisdiction's own ordinance format with one standard schema for retrieval, by building the ingestion pipeline that normalizes municipal and regional codes.
+  - Automated the platform's provisioning and deployment with Terraform and Ansible, hands-on and by directing infrastructure engineers, extending it from a single environment toward consistent multi-environment patterns.
 
 - job_title: Consultant
   org:
@@ -69,7 +81,8 @@ experience:
   content:
   - Spearheaded development of an operational response process for a 35-member service team to address incident recurrence and improve time-to-mitigation.
   - Designed and scaled a major incident response process for a 500+ member unit, introducing documentation standards and automated repair frameworks, enhancing collaboration and efficiency.
-  - Led operability team in creating feedback cycles and automated repair systems for distributed compute systems, enabling scalable incident response for backend systems impacting thousands of instances.
+  - Led the operability team to clear all eight prioritized ticket categories in two months, starting from an analysis of 90 days of tickets and converting the manual work behind them into alarms, tooling, and automated repair.
+  - Helped hold ticket volume flat at about 400 a week while Oracle Cloud grew from 31 to 72 datacenters, by running that program on KPI dashboards I built and reported on weekly to a Senior VP.
   - Contributed to foundational infrastructure for Kubernetes-based workloads on Oracle Cloud, benefiting high-profile customers like TikTok and xAI, enhancing service reliability and scalability.
 
 - job_title: Senior Engineer
