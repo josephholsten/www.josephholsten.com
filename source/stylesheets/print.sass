@@ -15,6 +15,15 @@
   #pdf-download
     display: none !important
 
+  // WeasyPrint does not load the external icon sprite; print plain bullets instead
+  .h-card
+    svg.icon
+      display: none
+
+    ul
+      list-style: disc inside
+      margin-left: 0.5em
+
   iframe
     display: none
 
